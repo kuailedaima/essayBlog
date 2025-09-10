@@ -9,24 +9,29 @@ export default navbar([
   },
   {
     text: "笔记",
-    prefix: "/notes/",
+    // prefix: "/notes/",
     icon: "note",
     children: [
       {
         text: "javaScript",
         icon: "js", 
-        link: 'javaScript/01.md',
+        link: 'notes/javaScript/01.md',
       },
       {
         text: "vue",
         // icon: "/assets/icon/svg/vue.svg", 
         icon: "Vue", 
-        link: 'vue/01.md',
+        link: 'notes/vue/01.md',
       },
       {
         text: "代码片段",
         icon: "daimapianduan", 
-        link: 'codeSnippet/01_前言.md',
+        link: 'notes/codeSnippet/01_前言.md',
+      },
+      {
+        text: "工具",
+        icon: "gongjuxiang", 
+        link: 'tools/navigate/front.md',
       },
     ],
   },
